@@ -453,10 +453,6 @@ const data = [
       [
         "Présentation « 40 ans d’engagement solidaire »",
         "assets/projets/esop/presentation-40-ans-6.jpg"
-      ],
-      [
-        "Affiche horaires de fêtes – maquette réalisée avec IA, décembre 2026",
-        "assets/projets/esop/affiche-fetes.jpg"
       ]
     ],
     "art": "assets/couvertures/esop.jpg",

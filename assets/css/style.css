@@ -124,3 +124,21 @@ body:before{display:none}
 .hero{top:52%}
 @media(max-width:759px){.top{height:58px;padding:0 12px}.top .wordmark{font-size:19px!important}.top .searchbox.open .search{width:min(46vw,190px)}.top .searchbox.open~.contacttop{display:none}.top .contacttop{position:static!important}.top .results{width:min(92vw,320px);right:-60px}.topright{gap:6px}}
 @media(max-width:759px){.top .results{position:fixed!important;top:62px!important;left:12px!important;right:12px!important;width:auto!important}}
+/* Livre ouvert */
+.inside{display:flex;align-items:center;justify-content:center;padding:9%}
+.inside .photo{margin:0;background:#fff;padding:5% 5% 4%;box-shadow:0 6px 18px #0003;transform:rotate(-2deg);width:100%;display:flex;flex-direction:column;gap:6%}
+.inside .photo img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;background:#eee}
+.inside .photo figcaption{font-size:calc(var(--w)*.045);line-height:1.3;color:#3d3a35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.insidetxt{font:800 calc(var(--w)*.12)/1 'Inter Tight',Arial;text-align:center}
+.page1{background:#fffdf8!important;padding:11% 10% 9%!important;justify-content:flex-start!important;gap:6%}
+.page1 .ptag{align-self:flex-start;font-size:calc(var(--w)*.05);font-weight:700;padding:.35em .8em;border-radius:.5em;letter-spacing:.02em}
+.page1 strong{font:700 calc(var(--w)*.11)/1.02 'Inter Tight',Arial!important;letter-spacing:-.03em!important}
+.pstats{list-style:none;margin:2% 0 0;padding:0;display:flex;flex-direction:column;gap:calc(var(--w)*.035)}
+.pstats li{display:flex;flex-direction:column;border-top:1px solid #14141420;padding-top:calc(var(--w)*.025)}
+.pstats b{font:700 calc(var(--w)*.075)/1.1 'Inter Tight',Arial}
+.pstats span{font-size:calc(var(--w)*.042);color:#6b665f}
+.page1 small{margin-top:auto;font-size:calc(var(--w)*.04)!important;color:#8a857c}
+.panel .ptag.big{display:inline-block;font-size:13px;font-weight:700;padding:5px 12px;border-radius:8px;letter-spacing:.02em}
+.panel h2{margin-top:12px!important}
+.nav button{background:#fff!important;border:1px solid #14141429;color:#141414}
+.nav button:hover{background:#f2f0ec!important}
